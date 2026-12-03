@@ -1,12 +1,12 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "Quais regiões vocês atendem?", a: "Atendemos todas as regiões de São Paulo. Chame no WhatsApp e informe o endereço da obra." },
-  { q: "A escavadeira vem com operador?", a: "Sim. A locação de escavadeira hidráulica é feita com operador próprio da JMA." },
-  { q: "Quais serviços vocês fazem?", a: "Escavação de terrenos, terraplanagem, demolição (inclusive com pição), abertura de valas, limpeza de terrenos e locação de escavadeira hidráulica." },
-  { q: "Vocês vendem viga de peroba?", a: "Sim. Viga de 12 cm por R$ 22,00 o metro e viga de 15 cm por R$ 30,00 o metro (valores de 2025, consulte disponibilidade)." },
-  { q: "Qual o horário de atendimento?", a: "Segunda a sexta das 8h às 17h, sábado das 8h às 14h. Domingo fechado." },
-  { q: "Onde vocês ficam?", a: "Estrada da Roselândia, 3107 – Cotia/SP, próximo à Liquigás. Venha nos visitar!" },
+  { q: "Quais regiões vocês atendem?", a: "Valinhos e toda a região, como Vinhedo, Campinas e cidades próximas. Chame no WhatsApp e informe o endereço." },
+  { q: "Vocês fazem portão sob medida?", a: "Sim. Portões de correr, basculantes, de abrir e sociais, todos sob medida para o seu espaço." },
+  { q: "Quais serviços vocês fazem?", a: "Portões, grades, corrimãos, guarda-corpos, escadas, coberturas, estruturas metálicas, solda e consertos em geral." },
+  { q: "Vocês fazem conserto?", a: "Sim. Consertamos portões, grades e qualquer peça de ferro, além de solda e pintura." },
+  { q: "Qual o horário de atendimento?", a: "Segunda a sexta das 8h às 17h." },
+  { q: "Onde vocês ficam?", a: "R. Marcílio Aníbal, 258 – Parque dos Cocais, Valinhos/SP." },
 ];
 
 export const FAQ = () => (

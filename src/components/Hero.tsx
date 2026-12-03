@@ -1,17 +1,18 @@
 import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
-import { HardHat, ShieldCheck, MapPin, ChevronDown } from "lucide-react";
+import { Flame, ShieldCheck, MapPin, ChevronDown } from "lucide-react";
 import { WHATSAPP } from "@/lib/contact";
+import heroImg from "@/assets/serralheria-hero.jpg.asset.json";
 
 const highlights = [
-  { icon: HardHat, title: "Com operador próprio", text: "Equipe experiente para operar as máquinas" },
-  { icon: ShieldCheck, title: "Máquina moderna e eficiente", text: "Serviço de qualidade e segurança em todas as etapas" },
-  { icon: MapPin, title: "Todas as regiões de São Paulo", text: "Atendemos obras grandes e pequenas" },
+  { icon: Flame, title: "Tudo sob medida", text: "Cada peça feita para o seu espaço" },
+  { icon: ShieldCheck, title: "Acabamento caprichado", text: "Material de qualidade e solda bem feita" },
+  { icon: MapPin, title: "Valinhos e região", text: "Atendemos casas, comércios e empresas" },
 ];
 
 export const Hero = () => {
-  const videoRef = useRef<HTMLVideoElement>(null);
+  const videoRef = useRef<HTMLImageElement>(null);
 
   useEffect(() => {
     const el = videoRef.current;
@@ -39,30 +40,24 @@ export const Hero = () => {
 
   return (
     <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden pt-32 md:pt-28">
-      <video
+      <img
         ref={videoRef}
-        src="/media/demolicao-predio.mp4"
-        poster="/media/demolicao-predio-poster.jpg"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
+        src={heroImg.url}
+        alt=""
         aria-hidden="true"
-        tabIndex={-1}
         className="absolute inset-0 h-full w-full object-cover will-change-transform"
         style={{ transform: "translate3d(0, 0, 0) scale(1.08)" }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-porto-black/95 via-porto-black/80 to-porto-black/45" />
 
       <div className="container relative z-10 px-4 mx-auto text-center">
-        <span className="eyebrow mb-6 rounded-full border border-porto-white/25 bg-porto-black/75 backdrop-blur-md px-5 py-2.5 text-porto-white tracking-[0.2em]">Sua obra em boas mãos</span>
+        <span className="eyebrow mb-6 rounded-full border border-porto-white/25 bg-porto-black/75 backdrop-blur-md px-5 py-2.5 text-porto-white tracking-[0.2em]">★★★★★ Nota 5,0 no Google</span>
         <h1 className="mb-6 text-[2.4rem] leading-[1.05] md:text-6xl font-extrabold uppercase text-porto-white animate-fade-in">
-          Demolição, escavação e terraplanagem<br />
-          <span className="text-primary">em São Paulo</span>
+          Portões, grades e estruturas metálicas<br />
+          <span className="text-primary">em Valinhos</span>
         </h1>
         <p className="mb-10 text-lg md:text-xl leading-relaxed text-porto-white/75 max-w-2xl mx-auto">
-          Força e compromisso em cada serviço: demolição, abertura de valas, limpeza de terrenos e locação de escavadeira hidráulica com operador.
+          Serralheria completa: portões, grades, corrimãos, coberturas e estruturas metálicas feitas sob medida, com capricho e preço justo.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button size="lg" className="hover-lift bg-gradient-primary hover:opacity-95 shadow-elegant rounded-full text-base px-8 py-6" asChild>

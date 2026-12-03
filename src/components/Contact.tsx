@@ -1,12 +1,11 @@
 import { Button } from "@/components/ui/button";
-import { MapPin, Phone, Clock, Instagram } from "lucide-react";
-import { WHATSAPP, PHONE_LABEL, OTHER_PHONES, ADDRESS, MAPS, INSTAGRAM } from "@/lib/contact";
+import { MapPin, Phone, Clock } from "lucide-react";
+import { WHATSAPP, PHONE_LABEL, ADDRESS, MAPS } from "@/lib/contact";
 
 const cards = [
   { icon: MapPin, title: "Endereço", body: ADDRESS, link: MAPS },
-  { icon: Phone, title: "WhatsApp e telefones", body: `${PHONE_LABEL} • ${OTHER_PHONES.join(" • ")}`, link: WHATSAPP },
-  { icon: Clock, title: "Horário de funcionamento", body: "Seg a sex: 8h às 17h • Sábado: 8h às 14h • Domingo: fechado" },
-  { icon: Instagram, title: "Instagram", body: "@jma.demolidora", link: INSTAGRAM },
+  { icon: Phone, title: "WhatsApp e telefones", body: PHONE_LABEL, link: WHATSAPP },
+  { icon: Clock, title: "Horário de funcionamento", body: "Seg a sex: 8h às 17h" },
 ];
 
 export const Contact = () => (
@@ -18,7 +17,7 @@ export const Contact = () => (
           Solicite seu <span className="text-primary">orçamento</span>
         </h2>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Atendimento em todas as regiões de São Paulo. Sua obra em boas mãos.
+          Atendimento em Valinhos e região. Orçamento sem compromisso.
         </p>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
@@ -44,14 +43,14 @@ export const Contact = () => (
         <div className="rounded-2xl border border-border/70 bg-card p-8 shadow-elegant flex flex-col justify-center">
           <h3 className="text-2xl font-extrabold uppercase mb-4">Orçamento rápido</h3>
           <p className="text-muted-foreground mb-6">
-            Envie pelo WhatsApp o serviço que precisa, o endereço e, se puder, fotos do local. Respondemos rapidinho.
+            Envie pelo WhatsApp o serviço que precisa, as medidas e, se puder, fotos do local. Respondemos rapidinho.
           </p>
           <Button size="lg" className="w-full bg-gradient-primary hover:opacity-90 shadow-elegant text-lg rounded-full" asChild>
             <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
               <Phone className="mr-2 h-5 w-5" /> Chamar no WhatsApp
             </a>
           </Button>
-          <p className="text-center text-xs text-muted-foreground mt-4">Operador próprio • Sem compromisso • Todas as regiões de SP</p>
+          <p className="text-center text-xs text-muted-foreground mt-4">Sob medida • Sem compromisso • Valinhos e região</p>
         </div>
       </div>
     </div>

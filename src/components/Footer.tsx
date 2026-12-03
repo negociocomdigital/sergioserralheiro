@@ -1,4 +1,5 @@
-import logo from "@/assets/jma-logo.png";
+import logoAsset from "@/assets/sergio-logo.png.asset.json";
+const logo = logoAsset.url;
 import { WHATSAPP, PHONE_LABEL } from "@/lib/contact";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
@@ -8,11 +9,11 @@ export const Footer = () => (
     <div className="h-1 w-full bg-gradient-brand" />
 
     <div className="container px-4 mx-auto py-12 flex flex-col md:flex-row items-center justify-between gap-8">
-      <img src={logo} alt="JMA Demolidora" className="h-24 w-auto rounded-lg" />
+      <img src={logo} alt="Sérgio Serralheiro" className="h-28 w-auto" />
 
       <div className="text-center md:text-right text-sm space-y-2">
         <p className="text-porto-white/85">
-          Demolição, escavação e terraplanagem — todas as regiões de São Paulo
+          Serralheria em Valinhos/SP e região
         </p>
         <a
           href={WHATSAPP}
@@ -24,14 +25,14 @@ export const Footer = () => (
           WhatsApp {PHONE_LABEL}
         </a>
         <p className="text-xs text-porto-white/60">
-          © {new Date().getFullYear()} JMA Demolidora. Todos os direitos reservados.
+          © {new Date().getFullYear()} Sérgio Serralheiro. Todos os direitos reservados.
         </p>
       </div>
     </div>
 
     <div className="border-t border-white/10">
       <p className="container px-4 mx-auto py-4 pb-20 sm:pb-4 text-center text-xs uppercase tracking-[0.18em] text-porto-white/70">
-        Força e compromisso em cada serviço
+        Ferro, solda e capricho em cada serviço
       </p>
     </div>
   </footer>
