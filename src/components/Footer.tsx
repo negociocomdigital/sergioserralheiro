@@ -30,7 +30,7 @@ export const Footer = () => (
     </div>
 
     <div className="border-t border-white/10">
-      <p className="container px-4 mx-auto py-4 text-center text-xs uppercase tracking-[0.18em] text-porto-white/70">
+      <p className="container px-4 mx-auto py-4 pb-20 sm:pb-4 text-center text-xs uppercase tracking-[0.18em] text-porto-white/70">
         Força e compromisso em cada serviço
       </p>
     </div>
