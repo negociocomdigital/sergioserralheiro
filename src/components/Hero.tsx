@@ -4,6 +4,7 @@ import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import { Flame, ShieldCheck, MapPin, ChevronDown } from "lucide-react";
 import { WHATSAPP } from "@/lib/contact";
 import heroImg from "@/assets/serralheria-hero.jpg.asset.json";
+import heroVideo from "@/assets/serralheria-fundo.mp4.asset.json";
 
 const highlights = [
   { icon: Flame, title: "Tudo sob medida", text: "Cada peça feita para o seu espaço" },
@@ -12,7 +13,7 @@ const highlights = [
 ];
 
 export const Hero = () => {
-  const videoRef = useRef<HTMLImageElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
     const el = videoRef.current;
@@ -40,11 +41,17 @@ export const Hero = () => {
 
   return (
     <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden pt-32 md:pt-28">
-      <img
+      <video
         ref={videoRef}
-        src={heroImg.url}
-        alt=""
+        src={heroVideo.url}
+        poster={heroImg.url}
+        muted
+        autoPlay
+        loop
+        playsInline
+        preload="auto"
         aria-hidden="true"
+        tabIndex={-1}
         className="absolute inset-0 h-full w-full object-cover will-change-transform"
         style={{ transform: "translate3d(0, 0, 0) scale(1.08)" }}
       />
